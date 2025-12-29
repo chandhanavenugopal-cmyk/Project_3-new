@@ -1,0 +1,72 @@
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+}
+/* background color of navabr */
+ .navbar { 
+   background-color: #000000 !important;
+ }
+
+/* home, about, etc in the navabr */
+ .navbar-brand, .nav-link { 
+  color: #ffffff !important;
+ } 
+
+/* .nav-link:hover {
+  color: #cccccc !important;
+} */
+
+/* .card {
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  color: #000000;
+} */
+
+/* .btn-primary {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.btn-primary:hover {
+  background-color: #333333;
+  border-color: #333333;
+} */
+
+.footer, footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.text-primary {
+  color: #000000 !important;
+}
+
+.bg-primary {
+  background-color: #000000 !important;
+}
+
+app-about {
+  color: aqua !important;
+}
+
+app-about h2 {
+  color: rgb(233, 244, 244) !important;
+}
+
+app-about p{
+  color: #000000 !important;
+}
+/* while writing css for angular use app- for different pages */
+app-service h2{
+  color: #000000 !important;
+}
+
+app-service h5{
+  color: #000000 !important;
+}
+
+app-home h1{
+  text-align: center;
+}
+
